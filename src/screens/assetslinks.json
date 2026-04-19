@@ -1,0 +1,14 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+	"namespace": "android_app",
+	"package_name": "com.ozoservirandroid.app",
+	"sha256_cert_fingerprints": [
+        "47:74:1A:BF:1E:84:8E:C1:7B:46:B7:B8:28:10:B2:93:3D:71:0C:7A:8C:FE:51:51:A0:E2:62:54:12:61:76:30",
+        "64:92:BC:97:F6:FE:0D:82:EF:EA:F6:90:04:C5:78:F7:10:09:13:2E:9D:94:C2:81:5B:A9:8A:47:8C:4C:A1:87"
+    ]
+  }
+}]
+
+
+
